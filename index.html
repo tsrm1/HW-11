@@ -1,0 +1,41 @@
+<!-- Задание 1
+Создайте HTML-форму с двумя полями ввода: для логина и пароля, 
+а также кнопкой "Войти".
+Используя JavaScript и DOM, напишите скрипт, 
+который будет проверять, совпадают ли введенные значения с заранее заданными
+значениями логина и пароля 
+(их нужно самому придумать и заранее указать в скрипте).
+Если значения совпадают, выведите сообщение об успешной аутентификации, 
+в противном случае - сообщение об ошибке. -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <form id="registerForm">
+      <label for="email">
+        Login
+        <input type="text" id="login" name="login"
+      /></label>
+      <div class="alertText hidden" id="login_alert"></div>
+
+      <label for="password">
+        Password
+        <input type="text" id="password" name="password" />
+      </label>
+      <div class="alertText hidden" id="password_alert"></div>
+
+      <div class="buttnons_block">
+        <input type="reset" value="Reset" class="btn" />
+        <input type="submit" value="Submit" class="btn" />
+      </div>
+      <div class="hidden" id="submited_info"></div>
+    </form>
+  </body>
+  <script src="/scripts/script.js"></script>
+</html>
